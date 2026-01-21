@@ -26,6 +26,6 @@
     "tailwindcss": "^4.1.13",
     "typescript": "^5.9.2",
     "ultracite": "5.3.4",
-    "wrangler": "^4.34.0"
+    "wrangler": "^4.59.1"
   }
 }
